@@ -1,0 +1,16 @@
+{
+  "name": "deep-space-alexandria-indexer-publisher",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "frontend/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace @deep-space-alexandria/client && npm run build --workspace @deep-space-alexandria/web",
+    "dev": "npm run dev --workspace @deep-space-alexandria/web -- --hostname 0.0.0.0",
+    "start": "node scripts/serve.mjs",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}
