@@ -15,17 +15,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "alexandria-access"
-version = "0.1.0"
-dependencies = [
- "cosmwasm-schema",
- "cosmwasm-std",
- "cw-storage-plus",
- "cw2",
- "thiserror 2.0.18",
-]
-
-[[package]]
 name = "alexandria-archive"
 version = "0.1.0"
 dependencies = [

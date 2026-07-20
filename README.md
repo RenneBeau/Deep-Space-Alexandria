@@ -8,7 +8,6 @@ Shareable testing release containing the browser indexer/publisher and the CosmW
 - `packages/client`: shared archive transport, IndexedDB indexes, bundle support, contract messages, and mesh evaluation.
 - `contracts/archive`: immutable work metadata and complete on-chain blob storage.
 - `contracts/trust`: endorsements, rejections, publisher labels, missing-label votes, and ordered trust events.
-- `contracts/access`: undeployed optional paid-access experiment.
 
 The client talks directly to the public Terra Classic RPC/LCD endpoints and deployed Alexandria contracts. No hosted project backend is required.
 
