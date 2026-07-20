@@ -1,0 +1,22 @@
+[package]
+name = "alexandria-archive"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+library = []
+
+[dependencies]
+cosmwasm-schema = "3.0.2"
+cosmwasm-std = "3.0.2"
+cw-storage-plus = "3.0.1"
+cw2 = "3.0.0"
+sha2 = "0.10.9"
+thiserror = "2.0.17"
+
+[dev-dependencies]
+cw-multi-test = "3.0.1"

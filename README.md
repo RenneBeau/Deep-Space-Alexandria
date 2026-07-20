@@ -1,11 +1,14 @@
-# Deep-Space-Alexandria Indexer/Publisher
+# Deep-Space-Alexandria
 
-Standalone testing snapshot of the browser indexer and publisher. This folder contains no CosmWasm source, deployment scripts, private deployment state, backend service, or external scan tool.
+Shareable testing release containing the browser indexer/publisher and the CosmWasm contract sources. This repository contains no private deployment state, generated contract artifacts, hosted backend service, or external scan tool.
 
 ## Contents
 
 - `frontend/web`: complete Next.js indexer, reader, publisher, wallet, labels, and trust-mesh interface.
 - `packages/client`: shared archive transport, IndexedDB indexes, bundle support, contract messages, and mesh evaluation.
+- `contracts/archive`: immutable work metadata and complete on-chain blob storage.
+- `contracts/trust`: endorsements, rejections, publisher labels, missing-label votes, and ordered trust events.
+- `contracts/access`: undeployed optional paid-access experiment.
 
 The client talks directly to the public Terra Classic RPC/LCD endpoints and deployed Alexandria contracts. No hosted project backend is required.
 
@@ -32,3 +35,14 @@ npm run build
 ```
 
 The complete static export is written to `frontend/web/out`. `npm start` serves that generated directory and therefore requires `npm run build` first.
+
+## Contracts
+
+Requirements: Rust with the `wasm32-unknown-unknown` target.
+
+```sh
+cargo test --workspace
+cargo build --release --target wasm32-unknown-unknown
+```
+
+Generated `target`, `artifacts`, and `.wasm` files are intentionally excluded from Git. Deployment must use reviewed reproducible optimizer output rather than an unoptimized local build.

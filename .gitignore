@@ -2,6 +2,9 @@ node_modules/
 dist/
 .next/
 out/
+target/
+artifacts/
+*.wasm
 *.tsbuildinfo
 .env
 .env.local
